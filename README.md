@@ -1,5 +1,4 @@
-# Hello World, I'm Taha 👋
+Hello World, I'm Taha 👋
 
-I am a Computer Engineering student with a strong interest in programming, Artificial Intelligence (AI), and automotive technology.
+Computer Engineering student exploring Artificial Intelligence, software development, and automotive technology. Building projects, learning new technologies, and working towards creating open-source developer tools.
 
-I enjoy learning new technologies, solving problems, and building projects.
