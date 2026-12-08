@@ -16,6 +16,14 @@ Computer Engineering student exploring Artificial Intelligence, software develop
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Taha-Gh86&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Taha-Gh86&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=Taha-Gh86&show_icons=true&theme=neon&card_width=420"
+    width="420"
+    height="180"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Taha-Gh86&layout=compact&theme=neon&card_width=420"
+    width="420"
+    height="180"
+  />
 </p>
