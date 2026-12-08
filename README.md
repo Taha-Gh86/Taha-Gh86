@@ -13,10 +13,11 @@ Computer Engineering student exploring Artificial Intelligence, software develop
   <img src="https://skillicons.dev/icons?i=cpp,python,git,github,linux" />
 </p>
 
+
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Taha-Gh86&show_icons=true&theme=radical&card_width=420&title_color=ff4b91&icon_color=00e5ff&text_color=ffffff&bg_color=141321&border_color=ff4b91" width="420" height="180" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Taha-Gh86&layout=donut&theme=radical&card_width=420&title_color=ff4b91&icon_color=00e5ff&text_color=ffffff&bg_color=141321&border_color=ff4b91" width="420" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Taha-Gh86&show_icons=true&title_color=38BDF8&icon_color=FACC15&text_color=4ADE80&bg_color=141B2D&border_color=EF4444&card_width=420" width="420" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Taha-Gh86&layout=donut&title_color=38BDF8&icon_color=FACC15&text_color=4ADE80&bg_color=141B2D&border_color=EF4444&card_width=420" width="420" height="180" />
 </p>
 
