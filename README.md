@@ -9,6 +9,6 @@ Computer Engineering student exploring Artificial Intelligence, software develop
 - Building personal and university projects
 
 ## Tech Stack
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,python,git,github,linux" />
 </p>
