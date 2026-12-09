@@ -6,11 +6,12 @@ Computer Engineering student exploring Artificial Intelligence, software develop
 ## Currently
 
 - Studying Computer Engineering
-- Exploring Artificial Intelligence
+- Learning Machine Learning
 - Building personal and university projects
 
 
 ## Tech Stack
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,python,git,github,linux" />
 </p>
